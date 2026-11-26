@@ -1,4 +1,9 @@
-## Hi there 👋
+##Hi, I'm Ahmed Nasser
+
+I'm a junior developer interested in Python, JavaScript, and Odoo.
+
+Currently learning, building projects, and improving my development skills.
+
 
 <!--
 **ahmed-aboelwafa01/ahmed-aboelwafa01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
